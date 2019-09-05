@@ -5,3 +5,15 @@ vas a este link https://github.com/zje-dev/BBcoder y descargas el proyecto como 
 ![](https://i.imgur.com/EJfKQnS.png)
 
 luego lo descomprimes y vas a la parte de plugins
+
+chrome: 
+
+![](https://i.imgur.com/60NUIki.png) 
+
+brave: 
+
+![](https://i.imgur.com/Rk8q61w.png)
+
+le das a la opción de cargar descomprimida y seleccionas el archivo _manifest.json_
+
+### firefox:
